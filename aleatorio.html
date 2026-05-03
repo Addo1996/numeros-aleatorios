@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador Neón Gótico</title>
+
+    <!-- Aquí el cambio -->
+    <link rel="stylesheet" href="aleatorio.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <h2>Generador de Números Aleatorios</h2>
+
+            <div class="form-row">
+                <label for="txtCantidad">Cantidad (5 - 20):</label>
+                <br><br>
+
+                <input type="number" id="txtCantidad" min="5" max="20" placeholder="Ej: 10">
+
+                <button class="btn" onclick="generarAleatorios()">Generar</button>
+            </div>
+
+            <div id="resultado" class="table-responsive"></div>
+        </div>
+    </div>
+
+    <script src="utilitarios.js"></script>
+    <script src="aleatorio.js"></script>
+</body>
+</html>
